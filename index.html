@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="나누리 공인중개사 — 부동산빅데이터와 GIS빅데이터 전문성, AI 활용 역량을 바탕으로 부동산의 가치를 분석합니다.">
+  <meta name="theme-color" content="#173f3a">
+  <title>나누리 공인중개사 | 데이터로 읽는 부동산</title>
+  <style>
+    :root{color-scheme:light;--ink:#183d38;--muted:#5f6d67;--paper:#f5f4ee;--line:#d9dfd6;--accent:#d3e4b0}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"맑은 고딕","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.7;word-break:keep-all}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:3px solid #b17a19;outline-offset:6px}
+    .wrap{width:min(1120px,calc(100% - 64px));margin:auto}
+    header{padding:34px 0 29px;border-bottom:1px solid var(--line)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:15px}
+    .brand-mark{width:49px;height:49px;border:1px solid #9cae9b;border-radius:50%;display:grid;place-items:center;flex:none}
+    .brand-mark svg{width:27px;height:27px}
+    h1{font-size:24px;letter-spacing:-1px;line-height:1.4;margin:0 0 3px;font-weight:750}
+    .phone{display:inline-block;font-size:16px;font-weight:600;letter-spacing:.5px}
+    .phone:hover{text-decoration:underline;text-underline-offset:5px}
+    .header-note{font-size:12px;letter-spacing:2px;color:var(--muted)}
+    main{padding-top:58px;padding-bottom:60px}
+    .hero{position:relative;overflow:hidden;background:var(--ink);border-radius:7px;color:#fff;padding:48px 48px 42px;isolation:isolate}
+    .hero::after{content:"";position:absolute;z-index:-1;width:410px;height:410px;right:-140px;top:-160px;border:1px solid #54756b;border-radius:50%;box-shadow:0 0 0 44px #ffffff04,0 0 0 88px #ffffff04,0 0 0 132px #ffffff04;pointer-events:none}
+    .eyebrow{margin:0 0 19px;font-size:12px;font-weight:700;letter-spacing:2.1px;color:var(--accent)}
+    h2{font-size:clamp(30px,4vw,45px);line-height:1.38;letter-spacing:-1.8px;margin:0 0 23px;font-weight:700}
+    h2 span{color:var(--accent)}
+    .intro{max-width:740px;margin:0;font-size:16px;line-height:1.95;color:#dce6df}
+    .intro strong{color:#fff;font-weight:700}
+    .expertise{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding-top:24px;border-top:1px solid #ffffff28}
+    .expertise span{font-size:12px;letter-spacing:.2px;border:1px solid #ffffff38;border-radius:99px;padding:5px 13px;color:#e0e9df}
+    .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:39px 0 18px}
+    h3{font-size:21px;letter-spacing:-.7px;margin:0}
+    .section-head p{font-size:13px;color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+    .card{position:relative;min-height:195px;background:#fffefa;border:1px solid var(--line);border-radius:7px;padding:24px;display:flex;flex-direction:column;align-items:flex-start;transition:transform .18s,border-color .18s,box-shadow .18s}
+    .card:hover{transform:translateY(-4px);border-color:#7a9784;box-shadow:0 10px 24px #173f3a0c}
+    .card-top{display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:22px}
+    .icon{width:32px;height:32px;stroke:var(--ink);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .number{font-size:12px;font-weight:600;color:#87948a;letter-spacing:1px}
+    .card-title{font-size:18px;font-weight:700;letter-spacing:-.7px;padding-right:24px;line-height:1.5}
+    .card-desc{font-size:13px;color:var(--muted);margin-top:6px;padding-right:20px}
+    .arrow{position:absolute;right:22px;bottom:25px;font-size:22px;line-height:1;color:#52705d;transition:transform .18s}
+    .card:hover .arrow{transform:translateX(3px)}
+    footer{border-top:1px solid var(--line);padding:23px 0 30px}
+    .footer-inner{display:flex;justify-content:space-between;gap:16px;font-size:12px;color:var(--muted)}
+    .footer-inner p{margin:0}
+    @media(max-width:760px){.wrap{width:calc(100% - 36px)}header{padding:23px 0}.header-note{display:none}h1{font-size:21px}main{padding-top:28px;padding-bottom:36px}.hero{padding:32px 27px}.intro{font-size:15px}.grid{gap:11px}.card{padding:18px;min-height:207px}.card-title{font-size:16px}.card-desc{font-size:12px}.arrow{right:16px;bottom:19px}.section-head{margin-top:29px}.section-head p{font-size:12px}}
+    @media(max-width:540px){.grid{grid-template-columns:1fr}.card{min-height:155px;padding:21px 23px}.card-top{margin-bottom:13px}.card-title{font-size:18px}.card-desc{font-size:13px}.arrow{right:23px;bottom:25px}.section-head{display:block}.section-head p{margin-top:4px}.footer-inner{flex-direction:column;gap:4px}.expertise{gap:7px}.expertise span{font-size:11px;padding:4px 10px}h2{letter-spacing:-1.2px}}
+    @media(prefers-reduced-motion:reduce){.card,.arrow{transition:none}.card:hover,.card:hover .arrow{transform:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M4 16 16 5l12 11M8 13v14h16V13M13 27V17h6v10"/></svg></div>
+        <div>
+          <h1>나누리 공인중개사</h1>
+          <a class="phone" href="tel:01023862818" aria-label="010-2386-2818로 전화하기">010-2386-2818</a>
+        </div>
+      </div>
+      <span class="header-note">NANURI REAL ESTATE</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="intro-title">
+      <p class="eyebrow">DATA INSIGHT · BETTER DECISIONS</p>
+      <h2 id="intro-title">데이터로 읽는 부동산,<br><span>더 명확해지는 선택.</span></h2>
+      <p class="intro">나누리 공인중개사는 <strong>부동산빅데이터 전문가</strong>와 <strong>GIS빅데이터 전문가</strong>로서의 전문성에 뛰어난 <strong>AI 활용 역량</strong>을 더합니다. 실거래와 가격 동향부터 인구·사업체의 공간적 특성까지, 다양한 데이터를 입체적으로 분석하여 고객의 합리적인 부동산 의사결정을 돕습니다.</p>
+      <div class="expertise" aria-label="핵심 전문 분야">
+        <span>부동산빅데이터</span><span>GIS빅데이터</span><span>AI 활용 분석</span>
+      </div>
+    </section>
+    <section aria-labelledby="analysis-title">
+      <div class="section-head">
+        <h3 id="analysis-title">부동산 데이터 분석</h3>
+        <p>관심 있는 분야를 선택해 살펴보세요.</p>
+      </div>
+      <nav class="grid" aria-label="부동산 분석 서비스">
+        <a class="card" href="realprice.html">
+          <div class="card-top"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 5v22h23M10 21l6-7 5 3 7-10M23 7h5v5"/></svg><span class="number" aria-hidden="true">01</span></div>
+          <span class="card-title">부동산실거래분석</span><span class="card-desc">실거래로 살펴보는 시장의 흐름</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card" href="broker.html">
+          <div class="card-top"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="11" width="22" height="16" rx="2"/><path d="M11 11V6h10v5M5 18h22M14 18v4h4v-4"/></svg><span class="number" aria-hidden="true">02</span></div>
+          <span class="card-title">중개업 매출 분석</span><span class="card-desc">데이터로 이해하는 중개업 현황</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card" href="pop.html">
+          <div class="card-top"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="10" r="4"/><path d="M5 27v-4a8 8 0 0 1 16 0v4M22 7a4 4 0 0 1 0 8M25 19a7 7 0 0 1 3 6v2"/></svg><span class="number" aria-hidden="true">03</span></div>
+          <span class="card-title">거주인구분석</span><span class="card-desc">지역의 수요를 읽는 인구 데이터</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card" href="job_lab.html">
+          <div class="card-top"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 28h23M7 28V6h12v22M19 13h7v15M11 11h4M11 16h4M11 21h4M22 18h1M22 23h1"/></svg><span class="number" aria-hidden="true">04</span></div>
+          <span class="card-title">직장인구및사업체분석</span><span class="card-desc">일자리와 사업체로 보는 지역 경제</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card" href="house.html">
+          <div class="card-top"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 15 16 4l13 11M7 13v15h18V13M13 28V18h6v10"/></svg><span class="number" aria-hidden="true">05</span></div>
+          <span class="card-title">전국주택공시가격분석</span><span class="card-desc">전국 주택의 공시가격 살펴보기</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card" href="landprice.html">
+          <div class="card-top"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="m4 9 8-4 8 4 8-4v22l-8 3-8-4-8 4ZM12 5v21M20 9v21"/></svg><span class="number" aria-hidden="true">06</span></div>
+          <span class="card-title">전국토지가격분석</span><span class="card-desc">지역별 토지가격과 가치 탐색</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><p>나누리 공인중개사 · 데이터에 전문성을 더하다</p><p>상담 문의 <a class="phone" style="font-size:12px" href="tel:01023862818">010-2386-2818</a></p></div></footer>
+</body>
+</html>
